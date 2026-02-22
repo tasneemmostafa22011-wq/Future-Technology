@@ -1,0 +1,22 @@
+.bg {
+    background-image: url(https://www.computersciencedegreehub.com/wp-content/uploads/2023/02/shutterstock_535124956-scaled.jpg);
+    background-size: cover;
+}
+.list {
+    list-style-type: none;
+    background-color: darkgrey;
+    position: fixed;
+    width: 100%;
+}
+.list li {
+    display: inline-block;
+    padding: 10px;
+    font-size: 20px;
+}
+.jumbotron {
+    background-image: url(https://www.productivity.ac.uk/wp-content/uploads/2025/01/Advanced-digital-technologies.jpg);
+    margin-top: 100px;
+}
+.heading {
+    display: inline-block;
+}
